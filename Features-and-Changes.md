@@ -9,8 +9,8 @@
 - [x] Disable Blackout Demo Mode game reset
 - [ ] Heal party post Blackout
 - [x] Remove map blocks at North & East of Silent Town
-- [ ] Implement Blue Follow feature at North & East exits like West to resolve crashing
-- [x] Cut tree implemented at West exit of Silent to reduce likelihood of soft lock during battle
+- [ ] Implement Blue Follow feature at North & East exits like West to resolve crashing (or some other scripted event)
+- [x] Cut tree implemented at Eastern exit of Silent to reduce likelihood of soft lock during battle
 - [x] Fix Rival battle
 - [x] Fix collision data for almost all normally available maps
 - [x] Remove some other map blockades w/minimal design changes (please let me know if I missed anything)
@@ -22,8 +22,14 @@
 - [ ] Fix PokéMarts buy/sell features
 - [x] Route 1 Rival Demo Reset dialogue partially disabled (still triggers when manually talking to Rival)
 - [x] Temporary Fix: Nanami gives extra items after Rival Battle
+- [ ] Make all new mon (and maybe old mon) accessible within just Gold Version until Silver can be built also
+- > _This might also stick around even after Silver can be built and may also have a hacky workaround for trade evolutons until trading can MAYBE be implemented down the road_
+- [ ] Fix shiny sparkle effect
+- [ ] Add shiny icon to mon status screen
 
 ## Stretch Goal Changes
+- [ ] Allow trading between at least between SW97 patched games
+- [ ] Upgrade to support GBC palette systems (based on existing SGB palettes)
 - [ ] English translation (may happen thanks to MDTravis's English patch work)
 - [ ] Full story recreation (even less likely)
 - [ ] Full Japanese story recreation (basically 0% chance)
