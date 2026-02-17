@@ -7,7 +7,7 @@
 * Opening the Debug Menu version of Bill's PC  or the one in the Player's bedroom before getting your starter Pokémon will cause the game to crash
 * Talking to the rival at the end of Route 1 will still trigger the end demo dialogue and reset the game
 * Storing Pokémon in the PC will corrupt them over time
-* > _Not exactly sure what causes them to corrupt so save states and limited usage of PC is recommended (likely either having too many mon in the PC or saving the game with the start menu and loading from the continue button on the title screen but could be other things too)
+* > Not exactly sure what causes them to corrupt so save states and limited usage of PC is recommended (likely either having too many mon in the PC or saving the game with the start menu and loading from the continue button on the title screen but could be other things too)
 
 ## Minor:
 * Nanami's dialogue incorrectly states that she is giving you 6 PokéBalls because the items that she gives you are a temporary workaround for the lack of functional shop
