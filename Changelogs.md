@@ -7,9 +7,9 @@
 * Resolved bug preventing saving introduced in V15
 * Removed extra debug warp points as this is what caused the save bug
 * Tweaked lots of maps to be more in line with later designs of the maps (see these commits for more imfo --------------)
-* > _This includes some new tiles being made to match the changes
-* > _Some weird issues in the newer maps were fixed based on what made the most logical fixes planned for by GF
-* > _Cut tree in northern Old City is able to be walked through until the cut bug for this location can be fixed
+* > _This includes some new tiles being made to match the changes_
+* > _Some weird issues in the newer maps were fixed based on what made the most logical fixes planned for by GF_
+* > _Cut tree in northern Old City is able to be walked through until the cut bug for this location can be fixed_
 
 ## Story Mode V15
 * Shiny Pinkmon sprite palettes have been corrected for SGB users ([eisnerguy1 code](https://github.com/pret/pokegold-spaceworld/commit/724922d535d179323c7d981a2ecaca8006c08173))
