@@ -1,3 +1,16 @@
+## Story Mode V17 (Upcoming)
+* Fixed cut tree in Old City
+* Added cut tree to eastern side of Silent to reduce risk of soft locks
+* Fixed all water spawn locations to be functional
+
+## Story Mode V16
+* Resolved bug preventing saving introduced in V15
+* Removed extra debug warp points as this is what caused the save bug
+* Tweaked lots of maps to be more in line with later designs of the maps (see these commits for more imfo --------------)
+* > _This includes some new tiles being made to match the changes
+* > _Some weird issues in the newer maps were fixed based on what made the most logical fixes planned for by GF
+* > _Cut tree in northern Old City is able to be walked through until the cut bug for this location can be fixed
+
 ## Story Mode V15
 * Shiny Pinkmon sprite palettes have been corrected for SGB users ([eisnerguy1 code](https://github.com/pret/pokegold-spaceworld/commit/724922d535d179323c7d981a2ecaca8006c08173))
 * Enabled the use of the Poison Stone and Heart Stone evolutions (tips from eisnerguy1)
