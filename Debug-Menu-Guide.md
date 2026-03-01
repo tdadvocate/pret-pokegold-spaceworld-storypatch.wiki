@@ -4,9 +4,13 @@ You can open the Debug Menu by pressing and holding the B Button while pressing 
 
 ### Page 1
 * Next Page
-* Warp 
+* Warp _(See Warp List Below)_
 * Sprite Viewer
 * Change Transportation
+* > Walk
+* > Bike
+* > skateboard
+* > Lapras (Surf)
 * Tools (Clock Adjustment & Such)
 * PC Menu
 * Close Menu
@@ -16,6 +20,9 @@ You can open the Debug Menu by pressing and holding the B Button while pressing 
 * Heal Pokemon
 * Trainer Gear
 * Mini Games
+* > Slots
+* > Poker
+* > Memory
 * Map Viewer (Tile Data)
 * Field Cut
 ### Page 3
@@ -26,3 +33,21 @@ You can open the Debug Menu by pressing and holding the B Button while pressing 
 * Follow NPC Test
 * Town Map
 * Close Menu
+
+### Warp Menu
+* Silent
+* Old
+* West
+* High Tech
+* Font
+* Birdon
+* New Type
+* Sugar
+* Blue Forest
+* Stand
+* Kanto
+* South
+* North
+* Route 15
+* Route 18
+* Silent Hills Forest
