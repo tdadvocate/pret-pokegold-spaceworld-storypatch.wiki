@@ -2,6 +2,13 @@
 * Fixed cut tree in Old City
 * Added cut tree to eastern side of Silent to reduce risk of soft locks
 * Fixed all water spawn locations to be functional
+* Fixed Cave and Power Plant tilesets to have modern collision (need to figure out pitfalls/grass in Cave later)
+* > _Also fixed half of the mart collision that was apparently missed_
+* Power Plant added to Route 18 so it is fully explorable now
+* > _It uses a different palette for the time being while I figure out how to fix the original one_
+* Corrected fly point in Birdon to be the new PokeCenter postion
+* Actually fixed the smaller mart maps for High Tech, Old, and North (hopefully)
+* Added access to Ruins of Alph through Font including Unown spawns inside the ruins (use Lapras to surf up the waterfall)
 
 ## Story Mode V16
 * Resolved bug preventing saving introduced in V15
