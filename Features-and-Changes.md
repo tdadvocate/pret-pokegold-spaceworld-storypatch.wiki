@@ -30,7 +30,7 @@
 ## Stretch Goal Changes
 - [ ] Allow trading between at least between SW97 patched games
 - [ ] Upgrade to support GBC palette systems (based on existing SGB palettes)
-- [ ] English translation (may happen thanks to MDTravis's English patch work)
+- [ ] English translation (thanks to MDTravis's English patch work, this will likely be happening relatively soon _tm_!)
 - [ ] Full story recreation (even less likely)
 - [ ] Full Japanese story recreation (basically 0% chance)
 - > _Full story recreation may include: Add the boat to travel between Fonto, High Tech, & West, Add the proper connections for Cave & Power Plant if actually intended to be used, story events found in other leaked sources, etc._
